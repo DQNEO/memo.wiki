@@ -7,9 +7,6 @@
 * 接続元のIPを制限する(hosts.allow, hosts.deny)
 * 一日一回 cat /var/log/secure　を眺める
 
-## 参考
-[さくらのVPSを借りたら真っ先にやるべきssh設定](http://blog.myfinder.jp/2010/09/vpsssh.html)
-
 ## 設定
 ### /etc/ssh/sshd_config
 ```
@@ -28,3 +25,6 @@ ALL:ALL
 ```
 ssh: 10.100.1.1
 ```
+
+## 参考
+[さくらのVPSを借りたら真っ先にやるべきssh設定](http://blog.myfinder.jp/2010/09/vpsssh.html)
