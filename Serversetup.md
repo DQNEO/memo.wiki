@@ -1,5 +1,3 @@
-[[sshd]]
-
 * useradd , wheel, visudo
 * 公開鍵をアップしてsshdを設定　[[sshd]]
 * 以後、一般ユーザでログインしてsudoで作業する
@@ -7,7 +5,8 @@
 * iptablesを設定(不要なポートは閉じる　またSSHには国内からのみアクセス可とする)
 
 
-## 参考URL
+## 参考リンク
+* [[sshd]]
 
 CentOSをサーバーとして活用するための基本的な設定
 http://tanaka.sakura.ad.jp/archives/001065.html
