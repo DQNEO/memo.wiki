@@ -1,7 +1,7 @@
 [[sshd]]
 
 * useradd , wheel, visudo
-* 公開鍵をアップしてsshdを設定　[[sshd]
+* 公開鍵をアップしてsshdを設定　[[sshd]]
 * 以後、一般ユーザでログインしてsudoで作業する
 * 不要なデーモンを停止
 * iptablesを設定(不要なポートは閉じる　またSSHには国内からのみアクセス可とする)
