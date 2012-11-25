@@ -10,18 +10,16 @@
 ## 参考
 [さくらのVPSを借りたら真っ先にやるべきssh設定](http://blog.myfinder.jp/2010/09/vpsssh.html)
 
-## /etc/ssh/sshd_config
+## 設定
+### /etc/ssh/sshd_config
 ```
 Port 9022
 PermitRootLogin no
 PermitEmptyPasswords no
 ChallengeResponseAuthentication no
 AllowUsers userhoge
-
-# hosts.deny
-ALL:ALL
-
-
-# hosts.allow
-ssh: 10.100.1.1
 ```
+#### hosts.deny
+`ALL:ALL`
+#### hosts.allow
+`ssh: 10.100.1.1`
