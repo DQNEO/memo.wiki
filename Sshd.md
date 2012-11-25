@@ -19,7 +19,12 @@ PermitEmptyPasswords no
 ChallengeResponseAuthentication no
 AllowUsers userhoge
 ```
-#### hosts.deny
-`ALL:ALL`
-#### hosts.allow
-`ssh: 10.100.1.1`
+#### /etc/hosts.deny
+```
+ALL:ALL
+```
+
+#### /etc/hosts.allow
+```
+ssh: 10.100.1.1
+```
