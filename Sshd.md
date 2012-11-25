@@ -13,6 +13,7 @@
 Port 9022
 PermitRootLogin no
 PermitEmptyPasswords no
+PasswordAuthentication no
 ChallengeResponseAuthentication no
 AllowUsers userhoge
 ```
