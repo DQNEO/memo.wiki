@@ -1,4 +1,3 @@
-https://gist.github.com/1607706
 
 SSHの設定
 https://gist.github.com/1670593
@@ -19,3 +18,7 @@ http://anond.hatelabo.jp/20101027225250
 
 今こそ見直すApacheの設定
 http://blog.nomadscafe.jp/2011/07/apache.html
+
+## 以下、ゴミ
+
+練習で書いたやつ https://gist.github.com/1607706
