@@ -1,6 +1,4 @@
 Welcome to the Myself wiki!
 
-Welcome to the wiki wiki!
-
-* [WikiSyntax](/DQNEO/Myself/wiki/WikiSyntax/)
+* [WikiSyntax](/DQNEO/Myself/wiki/Markdown/)
 * [Git](/DQNEO/Myself/wiki/Git/)
