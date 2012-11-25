@@ -16,6 +16,15 @@ PermitEmptyPasswords no
 ChallengeResponseAuthentication no
 AllowUsers userhoge
 ```
+### ~/.ssh/authorized_keys
+```
+su - userhoge
+mkdir ~/.ssh
+chmod 0700 ~/.ssh
+nano ~/.ssh/authorized_keys  # 手元のPCの公開鍵を張り付ける
+chmod 0600 ~/.ssh/authorized_keys
+```
+
 #### /etc/hosts.deny
 ```
 ALL:ALL
