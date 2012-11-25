@@ -1,6 +1,6 @@
-
 SSHの設定
 https://gist.github.com/1670593
+[[sshd]]
 
 - iptablesを設定(不要なポートは閉じる　またSSHには国内からのみアクセス可とする)
 - 不要なデーモンを停止
