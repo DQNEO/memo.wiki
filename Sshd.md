@@ -1,5 +1,6 @@
 ## 基本方針
 
+* 作業用の一般ユーザを作成
 * ポート番号を22以外に設定
 * パスワードグイン禁止(公開鍵認証方式のみ許可)
 * rootログイン禁止
@@ -8,6 +9,14 @@
 * 一日一回 cat /var/log/secure　を眺める
 
 ## 設定
+
+### 一般ユーザを作成
+
+```
+adduser -m userhoge
+passwd userhoge
+```
+
 ### /etc/ssh/sshd_config
 ```
 Port 9022
