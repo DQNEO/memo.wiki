@@ -42,7 +42,7 @@ ALL:ALL
 
 #### /etc/hosts.allow
 ```
-ssh: 10.100.1.1
+sshd: 10.100.1.1
 ```
 
 ## 参考
