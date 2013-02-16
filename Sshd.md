@@ -1,5 +1,6 @@
 ## 基本方針
 * 作業用の一般ユーザを作成
+* ssh2のみ許可
 * ポート番号を22以外に設定
 * rootログイン禁止
 * パスワード認証禁止,空パスワード禁止(公開鍵認証方式のみ許可)
@@ -16,6 +17,7 @@ passwd userhoge
 
 ### /etc/ssh/sshd_config
 ```
+Protocol 2
 Port 9022
 PermitRootLogin no
 PermitEmptyPasswords no
