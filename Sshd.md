@@ -4,6 +4,7 @@
 * ポート番号を22以外に設定
 * rootログイン禁止
 * パスワード認証禁止,空パスワード禁止(公開鍵認証方式のみ許可)
+* X Window Systemを使用しないのでX11転送も不要
 * ユーザを制限する
 * 接続元のIPを制限する(hosts.allow, hosts.deny)
 * 一日一回 cat /var/log/secure　を眺める
@@ -23,6 +24,8 @@ PermitRootLogin no
 PermitEmptyPasswords no
 PasswordAuthentication no
 ChallengeResponseAuthentication no
+UsePAM no
+X11Forwarding no
 AllowUsers userhoge
 ```
 ### ~/.ssh/authorized_keys
