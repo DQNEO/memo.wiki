@@ -1,6 +1,9 @@
 # Ubuntu9.04 on coLinux0.78 のセットアップ手順
 * 7zipでイメージを解凍・リネーム
 * colinux-daemon.exeを起動
+```
+c:\coLinux>colinux-daemon.exe @c:\z\cobuntu\ubuntu.conf
+```
 * Ubuntu側でのネットワーク設定
 ```bash
 cat << EOF  > /etc/network/interfaces
