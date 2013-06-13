@@ -2,6 +2,7 @@
 
 ### リンク集
 http://www.slideshare.net/youhei/git-12695573
+http://keijinsonyaban.blogspot.jp/2011/05/git.html
 
 ## メモ
 ### データ構造
