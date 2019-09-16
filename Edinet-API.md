@@ -12,4 +12,5 @@ https://disclosure.edinet-fsa.go.jp/EKW0EZ0015.html
 ## Call example
 
 提出された書類を把握するためのAPI
+
 https://disclosure.edinet-fsa.go.jp/api/v1/documents.json?date=2019-09-10&type=2
