@@ -1,10 +1,12 @@
 # GDB使い方メモ
 
-## x (Examine)
+## Commands
+### x (Examine memory)
 
 ```
-x/xg 0x7fffffffe5e0
-x/xg -96 + $rbp
+x/1xg 0x7fffffffe5e0
+x/1xg -96 + $rbp
+x/s
 ```
 
 ## look into stack
