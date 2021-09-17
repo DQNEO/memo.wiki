@@ -1,6 +1,11 @@
-# GDB使い方メモ
+# GDB tips
+
 
 ## Commands
+
+* x (examine memory)
+* info threads (show threads)
+
 ### x (Examine memory)
 
 ```
