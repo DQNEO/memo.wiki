@@ -1,6 +1,3 @@
-# GDB tips
-
-
 ## Commands
 
 * x (examine memory)
